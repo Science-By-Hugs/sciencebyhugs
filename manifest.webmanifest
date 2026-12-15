@@ -2,7 +2,7 @@
   "id": "./",
   "name": "Science By Hugs",
   "short_name": "SBH",
-  "description": "Science By Hugs research ecosystem.",
+  "description": "Science By Hugs — health research, backed by better technology.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -11,8 +11,8 @@
     "minimal-ui"
   ],
   "orientation": "any",
-  "background_color": "#06080D",
-  "theme_color": "#06080D",
+  "background_color": "#0D1116",
+  "theme_color": "#0D1116",
   "categories": [
     "science",
     "productivity"
