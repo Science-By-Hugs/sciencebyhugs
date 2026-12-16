@@ -1,10 +1,10 @@
 // v7: multi-page site. Network-first for pages, each page cached under its own URL.
-const CACHE_NAME = 'sbh-site-v12';
+const CACHE_NAME = 'sbh-site-v13';
 const APP_SHELL = [
   '/', '/about/', '/contact/', '/research-use/', '/terms/', '/privacy/', '/shipping/', '/returns-refunds/', '/communications/', '/quality-safety/',
   '/site.css', '/site.js', '/manifest.webmanifest',
-  '/assets/sbh-app-icon.svg', '/assets/sbh-apple-touch-icon.png',
-  '/assets/sbh-icon-192.png', '/assets/sbh-icon-512.png'
+  '/favicon.ico', '/assets/hugs-icon.svg', '/assets/hugs-apple-touch-icon.png',
+  '/assets/hugs-icon-192.png', '/assets/hugs-icon-512.png'
 ];
 
 self.addEventListener('install', event => {

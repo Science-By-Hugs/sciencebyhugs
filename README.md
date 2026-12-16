@@ -21,7 +21,7 @@ Every page shows the 21+ / research-use-only gate on first visit (`site.js`, sto
 - `site.css`: page basics, gate overlay, focus outlines, phone heading sizes.
 - `site.js`: RUO gate + service worker registration.
 - `sw.js`: network-first cache, each page under its own URL. **Bump `CACHE_NAME` on every release.**
-- `assets/`: icons and legacy product SVGs.
+- `assets/`: `hugs-icon.svg` (favicon), `hugs-apple-touch-icon.png`, `hugs-icon-192/512.png`, `hugs-icon-maskable-512.png` (h. in reactor ring, Dec 15 2026), plus legacy product SVGs. `/favicon.ico` for older browsers.
 
 ## Brand (hugs. package, approved Nov 15 2026)
 
