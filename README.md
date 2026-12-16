@@ -11,7 +11,7 @@ The main Science By Hugs website. A static site on GitHub Pages, deployed by `.g
 | `/` | Home: what we do, nexus. + pulse., why Hugs, how ordering works, text line |
 | `/about/` | Story, values, Stone-Bruckner Group |
 | `/contact/` | Text 725-310-7502 (anytime), calls 8–5 Mon–Fri PT, support@sciencebyhugs.com, mailing address |
-| `/research-use/` `/terms/` `/privacy/` `/shipping-refunds/` | Legal pages (one shared layout) |
+| `/research-use/` `/terms/` `/privacy/` `/shipping/` `/returns-refunds/` `/communications/` `/quality-safety/` | Issued v1.0 policies (one shared layout), PDFs in `/policies/` |
 
 Every page shows the 21+ / research-use-only gate on first visit (`site.js`, stored in `localStorage` as `sbh-ruo-ack-v1`). Bump the key's version to show it again to everyone.
 
@@ -47,16 +47,15 @@ Done:
 
 Done:
 - Contact hours: "Text us anytime · Calls 8 AM–5 PM, Mon–Fri (PT)".
-- Policy pages filled from the NEXUS v1.0 counsel-review drafts in Drive (Office of Legal Affairs): Research Use Only Policy, Terms of Use, Privacy Policy, Returns & Refunds v1.0, Shipping v0.1 "Matched". Internal counsel notes removed; wording kept close to the drafts. Pages say "Version 1.0 · Effective January 1, 2027". Renamed "Terms of Service" → "Terms of Use" and "Research Use Policy" → "Research Use Only Policy" site-wide to match.
-- **Shipping section changed from the counsel draft to match current operations** (needs counsel sign-off): ships to 50 states + DC (draft: local Las Vegas area standard, 50 states for eligible items only); flat $20 per order (draft: varies by provider); 24–48h processing + 5–7 business days stated (draft: "communicated separately"); local-delivery wording removed.
-- Refunds: added "Unpaid orders are canceled automatically after 24 hours" (current practice).
-- Privacy §10: deletion timing (14-day recovery, 30-day target) stated as fact; the draft says counsel must confirm it.
+- 7 policy pages built word-for-word from the **issued** v1.0 PDFs in `Science-By-Hugs/nexus-hugs` → `policies/final/` (Status: Issued, effective Jan 1 2027): Research Use Only, Terms of Use, Privacy, Shipping, Returns & Refunds, Communications, Quality & Safety. Text verified word-for-word against the PDFs; PDFs copied to `/policies/` with a "Download PDF" link on each page.
+- An earlier commit used older counsel-review copies from Drive and edited the shipping text. That is fully replaced. No policy wording on this site differs from the issued PDFs.
+- `/shipping-refunds/` replaced by `/shipping/` and `/returns-refunds/`; added `/communications/` and `/quality-safety/`. SW cache → v8.
 
 Next steps:
-1. **Do not merge until counsel signs off.** All four drafts are marked "counsel review, not issued", and the Privacy and RUO drafts say not to publish until confirmed.
-2. Add the vendor no-free-reship rule to Shipping §5 once its exact wording is decided.
-3. Confirm legal@sciencebyhugs.com is a working mailbox (the policies route appeals, deletion and complaints there).
-4. Confirm the NEXUS features the Privacy Policy promises (Privacy & Security Center, cookie preferences, optional MFA, inactivity notices) are live by Jan 1, or soften the wording.
+1. **When a policy changes:** update the PDF in nexus-hugs `policies/final/`, then re-run the conversion so the site matches (text must stay word-for-word).
+2. **Mismatch to resolve (business, not website):** the issued Shipping Policy says standard service is Las Vegas / North Las Vegas / Henderson, with only eligible products shipping to the 50 states, and that shipping charges vary by provider. Current operations are nationwide shipping and a $20 flat rate. Either update the policy (with counsel) or operations.
+3. Confirm legal@sciencebyhugs.com is a working mailbox (policies route appeals, deletion and complaints there).
+4. Merge when ready: all content is final; nothing left on placeholders.
 5. If the TestFlight link changes or the public beta closes, update the pulse. buttons in `/index.html`.
 6. Update the Science By Hugs design system artifact (still shows the Oct 24 brand).
 7. Optional: real logo SVGs from the brand package to replace the CSS-drawn ring.
