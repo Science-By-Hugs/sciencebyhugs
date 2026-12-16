@@ -46,16 +46,15 @@ Done:
 **Dec 15 2026 — policies + contact hours**
 
 Done:
-- Contact hours: "Text us anytime · Calls 8 AM–5 PM, Mon–Fri (PT)".
+- Contact hours: "Text us anytime · Calls 8 AM–5 PM, Mon–Fri (PT)". Added a Call button (tel:725-310-7502). legal@sciencebyhugs.com confirmed working.
 - 7 policy pages built word-for-word from the **issued** v1.0 PDFs in `Science-By-Hugs/nexus-hugs` → `policies/final/` (Status: Issued, effective Jan 1 2027): Research Use Only, Terms of Use, Privacy, Shipping, Returns & Refunds, Communications, Quality & Safety. Text verified word-for-word against the PDFs; PDFs copied to `/policies/` with a "Download PDF" link on each page.
 - An earlier commit used older counsel-review copies from Drive and edited the shipping text. That is fully replaced. No policy wording on this site differs from the issued PDFs.
 - `/shipping-refunds/` replaced by `/shipping/` and `/returns-refunds/`; added `/communications/` and `/quality-safety/`. SW cache → v8.
 
 Next steps:
 1. **When a policy changes:** update the PDF in nexus-hugs `policies/final/`, then re-run the conversion so the site matches (text must stay word-for-word).
-2. **Mismatch to resolve (business, not website):** the issued Shipping Policy says standard service is Las Vegas / North Las Vegas / Henderson, with only eligible products shipping to the 50 states, and that shipping charges vary by provider. Current operations are nationwide shipping and a $20 flat rate. Either update the policy (with counsel) or operations.
-3. Confirm legal@sciencebyhugs.com is a working mailbox (policies route appeals, deletion and complaints there).
-4. Merge when ready: all content is final; nothing left on placeholders.
+2. **Shipping Policy v1.1 (website only, needs legal review before merge):** changed from issued v1.0 to match operations: SH-01 → 50 states + DC, no local service area; SH-04 → flat $20 per order; SH-05 → 24–48h processing, 5–7 business days delivery; SH-07 → added "Replacement shipments are not provided free of charge, except where Science By Hugs is responsible for the loss or damage, or where a free replacement is legally required." All other clauses unchanged. The v1.0 PDF was removed from `/policies/`; add a v1.1 PDF when issued. **NEXUS (nexus-hugs `policies/final/`) still serves v1.0 and must be updated to v1.1 before Jan 1, since customers sign it there.**
+4. Merge once legal signs off on Shipping v1.1; everything else is final.
 5. If the TestFlight link changes or the public beta closes, update the pulse. buttons in `/index.html`.
 6. Update the Science By Hugs design system artifact (still shows the Oct 24 brand).
 7. Optional: real logo SVGs from the brand package to replace the CSS-drawn ring.

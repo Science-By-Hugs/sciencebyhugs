@@ -1,5 +1,5 @@
 // v7: multi-page site. Network-first for pages, each page cached under its own URL.
-const CACHE_NAME = 'sbh-site-v8';
+const CACHE_NAME = 'sbh-site-v9';
 const APP_SHELL = [
   '/', '/about/', '/contact/', '/research-use/', '/terms/', '/privacy/', '/shipping/', '/returns-refunds/', '/communications/', '/quality-safety/',
   '/site.css', '/site.js', '/manifest.webmanifest',
