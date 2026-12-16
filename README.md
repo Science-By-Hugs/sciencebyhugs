@@ -54,7 +54,7 @@ Done:
 Next steps:
 1. **When a policy changes:** update the PDF in nexus-hugs `policies/final/`, then re-run the conversion so the site matches (text must stay word-for-word).
 2. **Shipping Policy stays on issued v1.0 for now** (Dec 15: possible shipping snag). A v1.1 draft matching current operations (50 states + DC, flat $20, 24–48h / 5–7 days, no free reship) is in Drive → Office of Legal Affairs. When it is issued, update the `/shipping/` page and PDF, and NEXUS `policies/final/`.
-4. Ready to merge: all policies are the issued v1.0 versions.
+4. **Launched Dec 15 2026** (website-redesign fast-forwarded to main; live on sciencebyhugs.com).
 5. If the TestFlight link changes or the public beta closes, update the pulse. buttons in `/index.html`.
 6. Update the Science By Hugs design system artifact (still shows the Oct 24 brand).
 7. Optional: real logo SVGs from the brand package to replace the CSS-drawn ring.
