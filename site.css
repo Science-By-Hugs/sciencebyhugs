@@ -8,3 +8,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #3FB8FF;outline-offset:3p
 .gate [role=dialog]{max-width:600px}
 body.gate-open{overflow:hidden}
 @media (max-width:640px){h1{font-size:40px!important}h2{font-size:30px!important}}
+.text-fab{position:fixed;right:max(20px,env(safe-area-inset-right));bottom:max(20px,env(safe-area-inset-bottom));z-index:50;display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:999px;background:#3FB8FF;color:#0D1116;font-weight:600;font-size:16px;box-shadow:0 6px 24px rgba(0,0,0,.45)}
+.text-fab:hover{opacity:1;background:#5EC4FF}
+body.gate-open .text-fab{display:none}
+footer{padding-bottom:72px}
