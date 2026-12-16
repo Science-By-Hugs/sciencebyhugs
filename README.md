@@ -46,7 +46,7 @@ Done:
 **Dec 15 2026 — policies + contact hours**
 
 Done:
-- Contact hours: "Text us anytime · Calls 8 AM–5 PM, Mon–Fri (PT)". Added a Call button (tel:725-310-7502). Floating "Text now" pill (`.text-fab`, sms:) on every page, hidden while the RUO gate is open; text buttons on Home and Contact renamed "Text now" with the number underneath. legal@sciencebyhugs.com confirmed working.
+- Contact hours: "Text us anytime · Calls 8 AM–5 PM, Mon–Fri (PT)". Added a Call button (tel:725-310-7502). Floating "Text now" pill (`.text-fab`, sms:) on every page, hidden while the RUO gate is open; text buttons on Home and Contact renamed "Text now" (number not shown under the buttons, Dec 15). legal@sciencebyhugs.com confirmed working.
 - 7 policy pages built word-for-word from the **issued** v1.0 PDFs in `Science-By-Hugs/nexus-hugs` → `policies/final/` (Status: Issued, effective Jan 1 2027): Research Use Only, Terms of Use, Privacy, Shipping, Returns & Refunds, Communications, Quality & Safety. Text verified word-for-word against the PDFs; PDFs copied to `/policies/` with a "Download PDF" link on each page.
 - An earlier commit used older counsel-review copies from Drive and edited the shipping text. That is fully replaced. No policy wording on this site differs from the issued PDFs.
 - `/shipping-refunds/` replaced by `/shipping/` and `/returns-refunds/`; added `/communications/` and `/quality-safety/`. SW cache → v8.
