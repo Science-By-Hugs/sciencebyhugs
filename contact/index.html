@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/hugs.css">
 <script src="/site.js" defer></script>
 </head>
 <body>
@@ -38,48 +38,18 @@
 </div>
 
 </div>
-<div style="font-family: Inter, system-ui, sans-serif; background: #0D1116; color: #E8EDF2; min-height: 100vh">
-<header style="border-bottom: 1px solid #1E252E">
-<div style="max-width: 1200px; margin: 0 auto; padding: 18px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
-<a href="/" aria-label="Science By Hugs home" style="display: flex; align-items: center; gap: 12px; color: #E8EDF2">
-<div style="width: 36px; height: 36px; border-radius: 50%; border: 2px solid #3FB8FF; box-shadow: 0 0 12px rgba(63,184,255,0.35); display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 15px">h<span style="color: #3FB8FF">.</span></div>
-<span style="font-weight: 800; font-size: 20px; letter-spacing: -0.02em">hugs<span style="color: #3FB8FF">.</span></span>
-</a>
-<nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px; font-size: 15px; font-weight: 500">
-<a href="/about/" style="color: #B8C2CC">About</a>
-<a href="/#products" style="color: #B8C2CC">Products</a>
-<a href="/contact/" aria-current="page" style="color: #E8EDF2">Contact</a>
-<a href="https://nexus.sciencebyhugs.com/" style="background: #3FB8FF; color: #0D1116; font-weight: 600; padding: 11px 20px; border-radius: 999px">Shop nexus.</a>
-</nav>
-</div>
-</header>
+<header><div class="in"><a class="logo" href="/" aria-label="Science By Hugs home">hugs<span class="dot">.</span></a><a class="l" href="/#products">Products</a><a class="l" href="/about/">About</a><a class="l" href="/contact/" aria-current="page">Contact</a></div></header>
+<main><section style="padding-top:clamp(36px,6vw,72px)"><div class="ct"><h1>Talk to us.</h1><p class="soft">Texting is the fastest way to reach a real person.</p><div class="ways">
+<a class="way m" href="sms:+17253107502"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg><span><strong>Text us</strong><small>725-310-7502, anytime</small></span><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<a class="way" href="tel:+17253107502"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span><strong>Call</strong><small id="hrs">8 AM to 5 PM Pacific, Monday to Friday</small></span><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<a class="way" href="mailto:support@sciencebyhugs.com"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span><strong>Email</strong><small>support@sciencebyhugs.com</small></span><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<a class="way" href="https://nexus.sciencebyhugs.com/"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg><span><strong>Track an order</strong><small>It's in your nexus. account and your shipping email</small></span><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+</div></section>
+<script>{const p=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',weekday:'short',hour:'numeric',hourCycle:'h23'}).formatToParts(new Date()).map(x=>[x.type,x.value]));
+const on=!['Sat','Sun'].includes(p.weekday)&&+p.hour>=8&&+p.hour<17;document.getElementById('hrs').innerHTML='<i class="st'+(on?' on':'')+'"></i>'+(on?'Open now, until 5 PM Pacific':'Closed now. 8 AM to 5 PM Pacific, Monday to Friday')}</script></main>
+<footer><div class="in"><nav aria-label="Footer"><a href="/about/">About</a><a href="/contact/">Contact</a><a href="https://nexus.sciencebyhugs.com/">nexus.</a><a href="https://testflight.apple.com/join/HjWmwH8F">pulse.</a></nav>
+<div>All products sold by Science By Hugs are for research use only and are not intended for human consumption. Purchasers must be 21 or older. Nothing on this site is medical advice.</div>
+<div>1527 W Craig Rd, STE 1B #147, North Las Vegas, NV 89032</div><div>© 2026 Science By Hugs, a Stone-Bruckner Group company</div></div></footer>
 
-<section style="max-width: 1200px; margin: 0 auto; padding: 96px 32px; display: flex; flex-wrap: wrap; gap: 64px">
-<div style="flex: 1 1 420px; max-width: 760px; display: flex; flex-direction: column; gap: 28px">
-<div style="display: flex; flex-direction: column; gap: 16px">
-<h1 style="margin: 0; font-size: 56px; line-height: 1.05; font-weight: 800; letter-spacing: -0.035em">Talk to us.</h1>
-<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #B8C2CC">Texting is the fastest way to reach us, anytime. Calls are answered 8 AM–5 PM, Monday–Friday (PT). Save the number so you never lose it.</p>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 12px">
-<a href="sms:+17253107502" style="background: #3FB8FF; color: #0D1116; font-weight: 600; font-size: 20px; padding: 18px 30px; border-radius: 999px; font-variant-numeric: tabular-nums">Text now</a>
-<a href="tel:+17253107502" style="border: 1px solid #3A4450; color: #E8EDF2; font-weight: 600; font-size: 20px; padding: 17px 30px; border-radius: 999px">Call</a>
-</div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px">
-<div style="border: 1px solid #2B323C; border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 6px; min-width: 0; box-sizing: border-box"><span style="font-size: 13px; font-weight: 600; color: #9AA6B2">Email</span><a href="mailto:support@sciencebyhugs.com" style="font-size: 16px; overflow-wrap: anywhere">support@sciencebyhugs.com</a></div>
-<div style="border: 1px solid #2B323C; border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 6px; min-width: 0; box-sizing: border-box"><span style="font-size: 13px; font-weight: 600; color: #9AA6B2">Hours</span><span style="font-size: 16px; line-height: 1.5">Text us anytime<br>Calls 8 AM–5 PM, Mon–Fri (PT)</span></div>
-<div style="border: 1px solid #2B323C; border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 6px; grid-column: 1 / -1"><span style="font-size: 13px; font-weight: 600; color: #9AA6B2">Mailing address</span><span style="font-size: 16px; line-height: 1.5">1527 W Craig Rd, STE 1B #147, North Las Vegas, NV 89032</span></div>
-</div>
-<p style="margin: 0; font-size: 14px; line-height: 1.6; color: #8A96A3">Have an order? Your tracking number is in your nexus. account and your confirmation email.</p>
-</div>
-
-</section>
-
-<footer style="border-top: 1px solid #1E252E; background: #0A0D11">
-<div style="max-width: 1200px; margin: 0 auto; padding: 32px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 13px; color: #8A96A3">
-<span>© 2026 Science By Hugs · Research use only. Not for human consumption.</span>
-<span>A Stone-Bruckner Group company</span>
-</div>
-</footer>
-</div>
 </body>
 </html>
