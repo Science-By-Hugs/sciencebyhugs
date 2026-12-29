@@ -20,8 +20,9 @@ Every page shows the 21+ / research-use-only gate on first visit (`site.js`, sto
 
 - `404.html`: page shown for a wrong address (GitHub Pages picks it up by name).
 - `assets/hugs-share.png`: picture shown when a link to the site is texted or posted (1200 x 630).
-- `*/index.html`: one file per page, styles inline (converted from the design canvas).
-- `site.css`: page basics, gate overlay, focus outlines, phone heading sizes.
+- `*/index.html`: one file per page, styles in `hugs.css` (gate styles inline).
+- `hugs.css`: all styles for Home, About, Contact and 404.
+- `assets/home/`: product pictures on the home page.
 - `site.js`: RUO gate + service worker registration.
 - `sw.js`: network-first cache, each page under its own URL. **Bump `CACHE_NAME` on every release.**
 - `assets/`: `hugs-icon.svg` (favicon), `hugs-apple-touch-icon.png`, `hugs-icon-192/512.png`, `hugs-icon-maskable-512.png` (h. in reactor ring, Dec 15 2026), plus legacy product SVGs. `/favicon.ico` for older browsers.
