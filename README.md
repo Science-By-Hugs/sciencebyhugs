@@ -18,6 +18,8 @@ Every page shows the 21+ / research-use-only gate on first visit (`site.js`, sto
 
 ## Files
 
+- `404.html`: page shown for a wrong address (GitHub Pages picks it up by name).
+- `assets/hugs-share.png`: picture shown when a link to the site is texted or posted (1200 x 630).
 - `*/index.html`: one file per page, styles inline (converted from the design canvas).
 - `site.css`: page basics, gate overlay, focus outlines, phone heading sizes.
 - `site.js`: RUO gate + service worker registration.
